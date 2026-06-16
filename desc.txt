@@ -1,0 +1,63 @@
+migration-command-center
+│
+├── src/main/java
+│   └── com/rohan/migration_command_center
+│       │
+│       ├── controller
+│       │   ├── ApplicationController.java
+│       │   ├── DependencyController.java
+│       │   └── GraphController.java
+│       │
+│       ├── entity
+│       │   ├── ApplicationEntity.java
+│       │   └── DependencyEntity.java
+│       │
+│       ├── repository
+│       │   ├── ApplicationRepository.java
+│       │   └── DependencyRepository.java
+│       │
+│       ├── dto
+│       │   ├── GraphNodeDto.java
+│       │   ├── GraphEdgeDto.java
+│       │   └── GraphResponseDto.java
+│       │
+│       └── MigrationCommandCenterApplication.java
+│
+└── src/main/resources
+    └── application.yml
+
+
+
+
+dependency-discovery-service
+│
+├── src/main/java
+│   └── com/rohan/dependency_discovery_service
+│       │
+│       ├── dto
+│       │   ├── ApplicationDto.java
+│       │   └── DependencyDto.java
+│       │
+│       ├── service
+│       │   └── DiscoveryService.java
+│       │
+│       └── DependencyDiscoveryServiceApplication.java
+
+
+
+C:\Users\rohan\Downloads\POC\repos\auth-service
+
+{
+  "name": "payment-service",
+  "repoPath": "C:\Users\rohan\Downloads\POC\repos\auth-service",
+  "status": "IN_PROGRESS"
+}
+
+
+registration
+POST : http://localhost:8080/applications
+{
+  "name": "api-gateway",
+  "repoPath": "C:/Users/rohan/Downloads/POC/repos/api-gateway",
+  "status": "IN_PROGRESS"
+}
